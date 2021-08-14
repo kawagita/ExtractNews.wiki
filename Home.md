@@ -1,4 +1,2 @@
-- Usage
-- 使用法(https://github.com/kawagita/ExtractNews/wiki/使用法)
-
-
+- [Usage](https://github.com/kawagita/ExtractNews/wiki/usage/en/Usage.md)
+- [使用法](https://github.com/kawagita/ExtractNews/wiki/usage/ja/Usage.md)
